@@ -1,0 +1,936 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BYLUMIERE | Luxury Custom Press-On Sets</title>
+
+  <style>
+    .top-logo {
+  display: flex;
+  justify-content: center;
+  padding: 18px 0 6px;
+}
+
+.top-logo img {
+  height: 70px;
+  border-radius: 14px;
+}
+    :root {
+      --bg: #E7E5E1;
+      --section: #F8F7F4;
+      --text: #000000;
+      --accent: #C6A56B;
+      --hover: #8B6F5A;
+      --line: rgba(0, 0, 0, 0.08);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+      --radius: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Avenir, "Avenir Next", sans-serif;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* HEADER */
+
+    .site-header {
+      background: rgba(248, 247, 244, 0.96);
+      border-bottom: 1px solid var(--line);
+      padding: 30px 20px 15px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      backdrop-filter: blur(12px);
+    }
+
+    .socials {
+      position: absolute;
+      left: 30px;
+      top: 38px;
+      display: flex;
+      gap: 14px;
+    }
+
+    .socials a {
+      width: 34px;
+      height: 34px;
+      border: 1px solid var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s ease;
+    }
+
+    .socials a:hover {
+      background: var(--accent);
+    }
+
+    .socials svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--accent);
+      fill: none;
+      stroke-width: 1.7;
+      transition: 0.3s ease;
+    }
+
+    .socials a:hover svg {
+      stroke: white;
+    }
+
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .logo-wrap h1 {
+      font-family: Georgia, serif;
+      font-size: 3rem;
+      letter-spacing: 0.12em;
+      font-weight: 400;
+    }
+
+    .nav-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 36px;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown > a {
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .dropdown > a:hover {
+      color: var(--hover);
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: 140%;
+      left: 0;
+      min-width: 220px;
+      background: white;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 14px;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s ease;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .dropdown-menu a {
+      display: block;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      transition: 0.3s ease;
+    }
+
+    .dropdown-menu a:hover {
+      background: var(--section);
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      place-items: center;
+      padding: 100px 20px;
+      background:
+        linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)),
+        url('https://www.image2url.com/r2/default/images/1779566875221-2d3a6664-ef70-4c39-98e5-89d3475013bd.jpg');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      opacity: 0.9;
+    }
+
+    .hero h2 {
+      font-size: clamp(4rem, 10vw, 8rem);
+      line-height: 0.95;
+      font-family: Georgia, serif;
+      margin-bottom: 28px;
+      font-weight: 400;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      margin-bottom: 38px;
+    }
+
+    .primary-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 0 34px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: white;
+      font-weight: 700;
+      transition: 0.3s ease;
+    }
+
+    .primary-btn:hover {
+      background: var(--hover);
+      transform: translateY(-2px);
+    }
+
+    .intro {
+      padding: 120px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .intro h2 {
+      font-size: clamp(3rem, 7vw, 5rem);
+      font-family: Georgia, serif;
+      margin-bottom: 30px;
+      font-weight: 400;
+    }
+
+    .intro p {
+      line-height: 2;
+      color: #444;
+      font-size: 1.05rem;
+    }
+
+    /* CUSTOM CARD */
+
+    .custom-section {
+      padding: 0 20px 120px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 70px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(3rem, 7vw, 5rem);
+      font-family: Georgia, serif;
+      font-weight: 400;
+      margin-bottom: 18px;
+    }
+
+    .section-heading p {
+      color: #555;
+      line-height: 1.8;
+    }
+
+    .custom-card {
+      max-width: 1300px;
+      margin: auto;
+      min-height: 600px;
+      border-radius: 40px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 60px;
+      background:
+        linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)),
+        url('https://www.image2url.com/r2/default/images/1779567233670-b0ea9a62-487e-4d75-99b5-962fc5ff859e.png');
+      background-size: cover;
+      background-position: center;
+      transition: 0.5s ease;
+      box-shadow: var(--shadow);
+    }
+
+    .custom-card:hover {
+      transform: scale(1.01);
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.12);
+      transition: 0.4s ease;
+    }
+
+    .custom-card:hover .overlay {
+      background: rgba(0,0,0,0.35);
+    }
+
+    .custom-content {
+      position: relative;
+      z-index: 2;
+      max-width: 580px;
+      color: white;
+    }
+
+    .custom-content h3 {
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-family: Georgia, serif;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .custom-content p {
+      line-height: 1.9;
+      margin-bottom: 24px;
+    }
+
+    .custom-content ul {
+      padding-left: 20px;
+      line-height: 2;
+      margin-bottom: 30px;
+    }
+
+    .custom-content .primary-btn {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: 0.4s ease;
+    }
+
+    .custom-card:hover .primary-btn {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* PROCESS */
+
+    .process {
+      padding: 120px 20px;
+      background: var(--section);
+    }
+
+    .process-grid {
+      max-width: 1300px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .process-card {
+      background: white;
+      padding: 40px;
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .process-card span {
+      font-size: 4rem;
+      color: var(--accent);
+      font-family: Georgia, serif;
+      display: block;
+      margin-bottom: 24px;
+    }
+
+    .process-card h3 {
+      margin-bottom: 18px;
+      font-size: 1.3rem;
+    }
+
+    .process-card p {
+      line-height: 1.9;
+      color: #555;
+    }
+
+    /* REVIEWS */
+
+    .reviews {
+      padding: 120px 20px;
+    }
+
+    .review-grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: white;
+      border-radius: 30px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+
+    .review-card p {
+      line-height: 2;
+      margin-bottom: 24px;
+      color: #444;
+    }
+
+    .review-card strong {
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    /* CUSTOM ORDER */
+
+    .custom-order {
+      background: var(--section);
+      padding: 120px 20px;
+    }
+
+    .custom-order h2 {
+      text-align: center;
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-family: Georgia, serif;
+      margin-bottom: 70px;
+      font-weight: 400;
+    }
+
+    .luxury-form {
+      max-width: 1100px;
+      margin: auto;
+      background: white;
+      border-radius: 40px;
+      padding: 50px;
+      box-shadow: var(--shadow);
+    }
+
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .luxury-form label {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 26px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .luxury-form input,
+    .luxury-form select,
+    .luxury-form textarea {
+      border: 1px solid var(--line);
+      padding: 18px;
+      border-radius: 18px;
+      font-family: inherit;
+      background: #fff;
+      font-size: 1rem;
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .tutorial-box,
+    .price-box,
+    .payment-box {
+      background: var(--section);
+      border-radius: 24px;
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+
+    .tutorial-box h4 {
+      margin-bottom: 14px;
+      font-size: 1.2rem;
+    }
+
+    .tutorial-box p {
+      line-height: 1.8;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .tutorial-image {
+      height: 260px;
+      border-radius: 20px;
+      background:
+        linear-gradient(rgba(0,0,0,0.08), rgba(0,0,0,0.08)),
+        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1887&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .price-box strong {
+      display: block;
+      font-size: 2rem;
+      margin: 14px 0;
+    }
+
+    .price-box p {
+      line-height: 1.8;
+      color: #555;
+    }
+
+    .payment-box {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .payment-box label {
+      flex-direction: row;
+      align-items: center;
+      margin: 0;
+      text-transform: none;
+      font-weight: 600;
+      gap: 12px;
+    }
+
+    button {
+      border: none;
+      background: var(--accent);
+      color: white;
+      min-height: 58px;
+      padding: 0 36px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: var(--hover);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      background: white;
+    }
+
+    footer h3 {
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      margin-bottom: 12px;
+      font-weight: 400;
+    }
+
+    footer p {
+      color: #555;
+      line-height: 1.8;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width: 900px) {
+      .grid-two,
+      .process-grid,
+      .review-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .custom-card {
+        padding: 40px;
+      }
+
+      .socials {
+        left: 18px;
+        top: 24px;
+      }
+    }
+
+    @media(max-width: 640px) {
+      .logo-wrap h1 {
+        font-size: 2rem;
+      }
+
+      .nav-bar {
+        gap: 18px;
+      }
+
+      .dropdown > a {
+        font-size: 0.72rem;
+      }
+
+      .hero {
+        padding: 80px 20px;
+      }
+
+      .custom-card,
+      .luxury-form,
+      .process-card,
+      .review-card {
+        padding: 28px;
+      }
+
+      .custom-content h3 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <div class="socials">
+      <a href="https://www.instagram.com/bylumiere_om?igsh=MXYxZDNpdG9iZWN6aQ==" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+          <circle cx="12" cy="12" r="4"></circle>
+        </svg>
+      </a>
+
+      <a href="https://www.tiktok.com/@bylumiere_om?_r=1&_t=ZS-96bpWBByUqL" aria-label="TikTok">
+        <svg viewBox="0 0 24 24">
+          <path d="M14 3v10.5a3.5 3.5 0 1 1-3.5-3.5"></path>
+        </svg>
+      </a>
+    </div>
+
+    <div class="logo-wrap">
+      <h1>BYLUMIERE</h1>
+    </div>
+
+    </nav>
+    <header class="site-header"></header>
+    <div class="top-logo">
+  <img src="https://www.image2url.com/r2/default/images/1779565951383-0e415245-23e9-49dc-8a89-ed2a3a9cbb25.jpg" alt="image" />
+  
+</div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+
+        <p class="eyebrow">Luxury Custom Press-On Sets</p>
+
+        <h2>BYLUMIERE</h2>
+
+        <p>
+          Luxury handmade press-on sets designed around your personal style.
+          Elegant finishes, custom sizing, feminine details, and a premium ordering experience.
+        </p>
+
+        <a href="#custom-order" class="primary-btn">
+          Start Custom Order
+        </a>
+
+      </div>
+    </section>
+
+    <section class="intro">
+      <h2>Luxury press-on nails with an editorial beauty feel.</h2>
+
+      <p>
+        BYLUMIERE creates elegant reusable press-on nail sets tailored to your aesthetic.
+        Every order is designed with attention to detail, luxury packaging, custom sizing,
+        and a soft feminine experience inspired by modern beauty editorials.
+      </p>
+    </section>
+
+    <section class="custom-section">
+
+      <div class="section-heading">
+        <h2>Customize Your Set</h2>
+
+        <p>
+          Create a fully customized BYLUMIERE press-on set tailored to your personal style.
+        </p>
+      </div>
+
+      <div class="custom-card">
+
+        <div class="overlay"></div>
+
+        <div class="custom-content">
+
+          <h3>Customize Your Set</h3>
+
+          <p>
+            Create a luxury personalized press-on set designed around your inspiration,
+            preferred shapes, charms, lengths, and aesthetic.
+          </p>
+
+          <ul>
+            <li>Upload inspiration photos</li>
+            <li>Choose charms</li>
+            <li>Select 3D nail designs</li>
+            <li>Custom sizing and lengths</li>
+            <li>Luxury personalized order experience</li>
+          </ul>
+
+          <a href="#custom-order" class="primary-btn">
+            Start Custom Order
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+
+      <div class="section-heading">
+        <h2>How It Works</h2>
+
+        <p>
+          Simple, elegant, and personalized from first message to final set.
+        </p>
+      </div>
+
+      <div class="process-grid">
+
+        <article class="process-card">
+          <span>01</span>
+          <h3>Send Inspiration</h3>
+          <p>
+            Upload inspiration photos or explain your preferred aesthetic, details, and finishes.
+          </p>
+        </article>
+
+        <article class="process-card">
+          <span>02</span>
+          <h3>Customize Details</h3>
+          <p>
+            Select charms, 3D elements, lengths, sizing, and additional luxury customizations.
+          </p>
+        </article>
+
+        <article class="process-card">
+          <span>03</span>
+          <h3>Receive Your Set</h3>
+          <p>
+            Your handmade BYLUMIERE press-on set is prepared, packaged beautifully, and delivered.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="reviews">
+
+      <div class="section-heading">
+        <h2>Client Notes</h2>
+
+        <p>
+          Elegant custom sets designed for modern feminine beauty.
+        </p>
+      </div>
+
+      <div class="review-grid">
+
+        <article class="review-card">
+          <p>
+            “The quality felt genuinely luxurious. The sizing fit perfectly and the details were beautiful.”
+          </p>
+
+          <strong>Maya R.</strong>
+        </article>
+
+        <article class="review-card">
+          <p>
+            “My custom set looked exactly like my inspiration photos. Packaging and presentation were stunning.”
+          </p>
+
+          <strong>Lina A.</strong>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="custom-order" id="custom-order">
+
+      <h2>Customize Your Set</h2>
+
+      <form class="luxury-form">
+
+        <div class="grid-two">
+
+          <label>
+            Full Name
+            <input type="text" required>
+          </label>
+
+          <label>
+            Phone Number
+            <input type="tel" required>
+          </label>
+
+          <label>
+            Email Address
+            <input type="email" required>
+          </label>
+
+        </div>
+
+        <label>
+          Upload Nail Inspiration
+          <input type="file" accept="image/*">
+        </label>
+
+        <div class="tutorial-box">
+
+          <h4>Nail Sizing Guide</h4>
+
+          <p>
+            Place your hand flat under bright lighting and photograph all nails clearly.
+            Keep fingers straight and visible for accurate custom sizing.
+          </p>
+
+          <div class="tutorial-image"></div>
+
+        </div>
+
+        <label>
+          Upload Nail Sizing Photo
+          <input type="file" accept="image/*">
+        </label>
+
+        <div class="grid-two">
+
+          <label>
+            Charms
+            <select>
+              <option>No</option>
+              <option>Yes</option>
+            </select>
+          </label>
+
+          <label>
+            3D Nail Art
+            <select>
+              <option>No</option>
+              <option>Yes</option>
+            </select>
+          </label>
+
+        </div>
+
+        <label>
+          Charm / 3D Notes
+          <textarea placeholder="Pearls, bows, chrome, floral accents, aura effect..."></textarea>
+        </label>
+
+        <div class="grid-two">
+
+          <label>
+            Nail Size
+            <select>
+              <option>None selected </option>
+              <option>XS 1 – 1.5 cm </option>
+              <option>S 1.5 – 2 cm</option>
+              <option>M 2.5 – 3 cm  </option>
+              <option>L 3.5 – 4 cm </option>
+              <option>XL 4.5 – 5+ cm </option>
+            </select>
+          </label>
+
+          <label>
+            Length
+            <select>
+              <option>None selected </option>
+              <option>Short (1.5 - 2cm)</option>
+              <option>Medium (2.5 - 3cm)</option>
+              <option>Long (3.5 - 4cm)</option>
+              <option>XL Long (4.5 - 5cm)</option>
+            </select>
+          </label>
+
+        </div>
+
+        <div class="price-box">
+
+          Estimated Starting Price
+
+          <strong>10 OMR</strong>
+
+          <p>
+            Final price and estimated delivery time will be confirmed via email or Instagram.
+          </p>
+
+        </div>
+
+        <div class="payment-box">
+
+          <label>
+            <input type="radio" name="payment">
+            Cash on Delivery (+1 OMR fee)
+          </label>
+
+          <label>
+            <input type="radio" name="payment">
+            Pay by Bank Transfer
+          </label>
+
+        </div>
+
+        <button type="submit">
+          Submit Custom Order
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <h3>BYLUMIERE</h3>
+
+    <p>
+      Luxury custom press-on nail sets · Handmade feminine beauty · Oman
+    </p>
+  </footer>
+
+</body>
+</html>
